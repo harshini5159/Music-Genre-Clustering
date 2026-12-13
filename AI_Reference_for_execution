@@ -1,0 +1,207 @@
+# TELUGU MUSIC GENRE CLUSTERING AND COLLABORATIVE LISTENING SYSTEM
+## Complete Setup and Execution Commands (Windows)
+
+GitHub Repository:
+https://github.com/harshini5159/Music-Genre-Clustering
+
+Project Folder:
+C:\Music-Genre-Clustering
+
+==================================================
+1. INSTALLATION REQUIREMENTS
+==================================================
+
+Install these before starting:
+- Git
+- Python 3.11
+- Node.js (LTS)
+- Visual Studio Code
+
+Check installations:
+
+git --version
+python --version
+node --version
+npm --version
+
+==================================================
+2. DOWNLOAD PROJECT FROM GITHUB
+==================================================
+
+Open PowerShell or VS Code terminal.
+
+cd C:\
+
+Clone the repository:
+
+git clone https://github.com/harshini5159/Music-Genre-Clustering.git
+
+Open the project folder:
+
+cd C:\Music-Genre-Clustering
+
+Open in VS Code:
+
+code .
+
+==================================================
+3. BACKEND SETUP
+==================================================
+
+Move into backend folder:
+
+cd backend
+
+Create Python virtual environment:
+
+python -m venv .venv
+
+Activate virtual environment:
+
+.venv\Scripts\Activate.ps1
+
+Upgrade pip:
+
+python -m pip install --upgrade pip
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Install additional machine learning and audio libraries if they are not already installed:
+
+pip install numpy pandas scikit-learn librosa matplotlib scipy
+
+==================================================
+4. ADD AUDIO FILES
+==================================================
+
+Place legally obtained .mp3 or .wav audio files inside:
+
+backend\audio\
+
+Example:
+
+backend\audio\song1.mp3
+backend\audio\song2.mp3
+backend\audio\song3.wav
+
+==================================================
+5. RUN BACKEND SERVER
+==================================================
+
+Make sure terminal is inside backend folder and virtual environment is activated.
+
+Run:
+
+python -m uvicorn main:app --reload --port 8000
+
+Backend URL:
+
+http://127.0.0.1:8000
+
+API Documentation:
+
+http://127.0.0.1:8000/docs
+
+Keep this terminal running.
+
+==================================================
+6. FRONTEND SETUP
+==================================================
+
+Open a SECOND terminal in VS Code.
+
+Move to frontend folder:
+
+cd C:\Music-Genre-Clustering\frontend
+
+Install frontend dependencies:
+
+npm install
+
+==================================================
+7. RUN FRONTEND SERVER
+==================================================
+
+Run:
+
+npm run dev
+
+Frontend URL:
+
+http://localhost:5173
+
+Open the URL in your browser.
+
+Keep this terminal running.
+
+==================================================
+8. PROJECT EXECUTION
+==================================================
+
+1. Start the backend server.
+2. Start the frontend server in another terminal.
+3. Open http://localhost:5173
+4. Test audio playback.
+5. Test music genre clustering.
+6. Test song recommendations.
+7. Test collaborative listening.
+
+==================================================
+9. STOP THE SERVERS
+==================================================
+
+In the backend terminal:
+
+Ctrl + C
+
+In the frontend terminal:
+
+Ctrl + C
+
+==================================================
+10. UPDATE PROJECT FROM GITHUB
+==================================================
+
+Move to the project folder:
+
+cd C:\Music-Genre-Clustering
+
+Get the latest GitHub changes:
+
+git pull origin main
+
+==================================================
+11. UPLOAD YOUR CODE CHANGES TO GITHUB
+==================================================
+
+Check changed files:
+
+git status
+
+Stage changes:
+
+git add .
+
+Commit changes:
+
+git commit -m "Update project"
+
+Push changes:
+
+git push origin main
+
+==================================================
+12. IMPORTANT NOTES
+==================================================
+
+- Backend and frontend must run in separate terminals.
+- Keep both terminals open while using the application.
+- Audio files are not included in the public GitHub repository.
+- Restore your legally obtained audio files into backend\audio\ after cloning.
+- Do not upload copyrighted commercial songs without permission.
+- If dependencies change, update requirements.txt.
+- If port 8000 or 5173 is already in use, stop the previous server before restarting.
+
+PROJECT SUCCESSFULLY EXECUTED!
