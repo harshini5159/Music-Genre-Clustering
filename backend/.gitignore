@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+backend/.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/

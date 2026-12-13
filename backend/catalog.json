@@ -1,0 +1,53 @@
+{
+  "songs": [
+    {
+      "id": "seethamma-vakitlo-sirimalle-chettu",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "artist": "Chitra, Sri Mani",
+      "language": "Telugu",
+      "filename": "Seethamma Vakitlo Sirimalle Chettu-SenSongsMp3.Co.mp3"
+    },
+    {
+      "id": "aaya-sher",
+      "title": "Aaya Sher",
+      "artist": "Anirudh Ravichander",
+      "language": "Telugu",
+      "filename": "Aayasher.mpeg"
+    },
+    {
+      "id": "blockbuster",
+      "title": "Blockbuster",
+      "artist": "Shreya Ghoshal, Nakash Aziz",
+      "language": "Telugu",
+      "filename": "Blockbuster.mpeg"
+    },
+    {
+      "id": "its-your-love",
+      "title": "Its Your Love",
+      "artist": "Naresh Iyer",
+      "language": "Telugu",
+      "filename": "Its_your_love.mpeg"
+    },
+    {
+      "id": "mari-antaga",
+      "title": "Mari Antaga",
+      "artist": "Sri Mani, Mani Sharma",
+      "language": "Telugu",
+      "filename": "Mari_antaga.mpeg"
+    },
+    {
+      "id": "ramulo",
+      "title": "Ramuloo Ramula",
+      "artist": "Anurag Kulkarni, Mangli",
+      "language": "Telugu",
+      "filename": "Ramulo.mpeg"
+    },
+    {
+      "id": "svsc",
+      "title": "SVSC Theme",
+      "artist": "Mani Sharma",
+      "language": "Telugu",
+      "filename": "SVSC.mpeg"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": "song-001",
+    "title": "Sample Telugu Song",
+    "artist": "Sample Artist",
+    "language": "Telugu",
+    "filename": "song_01.mp3"
+  },
+  {
+    "id": "song-002",
+    "title": "Sample Tamil Song",
+    "artist": "Sample Artist",
+    "language": "Tamil",
+    "filename": "song_02.mp3"
+  }
+]
